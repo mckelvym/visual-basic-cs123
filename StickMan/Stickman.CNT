@@ -1,0 +1,24 @@
+:Base Stickman.hlp
+:Title Help for Stickman.exe
+:Index Index for Stickman.hlp=Stickman.hlp
+1 Stickman Commands
+2 stand up=Hlp_stand_up
+2 sit down=Hlp_sit_down
+2 step=Hlp_step
+2 turn around=Hlp_turn_aroundx
+2 raise arms=Hlp_raise_arms
+2 lower arms=Hlp_lower_arms
+1 Looping and Counters
+2 Looping=Hlp_looping
+2 if counter 0 goto=Hlp_if_counter
+2 if touching wall goto=Hlp_if_touching
+2 goto=Hlp_goto
+2 decrease counter=Hlp_decrease_counter
+2 increase counter=Hlp_increase_counter
+1 Make
+2 Looping and Counters=Hlp_increase_counter
+2 check code=Hlp_check_code
+2 check code errors=Hlp_check_code1
+2 step through=Hlp_step_through
+2 run=Hlp_run
+2 initialize=Hlp_Initializexxx

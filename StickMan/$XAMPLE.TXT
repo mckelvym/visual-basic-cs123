@@ -1,0 +1,18 @@
+1 if counter = 0 goto 4
+2 decrease counter
+3 goto 1
+4 stand up
+5 raise arms
+6 if touching wall goto 17
+7 step
+8 increase counter
+9 if touching wall goto 11
+10 goto 7
+11 turn around
+12 if counter = 0 goto 16
+13 step
+14 decrease counter
+15 goto 12
+16 turn around
+17 lower arms
+18 sit down
